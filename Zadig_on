@@ -1,0 +1,110 @@
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_046D&PID_C53A&REV_4003&MI_02
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_046d&Class_03&SubClass_00&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (1): USB\VID_046D&PID_C53A&MI_02\7&12160F0C&0&0002
+libwdi:debug [wdi_create_list] Device description: 'USB Receiver (Interface 2)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_0BDA&PID_8153&REV_3000
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_0BDA&Class_FF&SubClass_FF&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 11.19.602.2025
+libwdi:debug [wdi_create_list] rtucx22x64 USB device (2): USB\VID_0BDA&PID_8153\000001
+libwdi:debug [wdi_create_list] Device description: 'USB 10/100/1000 LAN'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_046D&PID_08E5&REV_0021&MI_00
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_046d&Class_0e&SubClass_03&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.6584
+libwdi:debug [wdi_create_list] usbvideo USB device (3): USB\VID_046D&PID_08E5&MI_00\7&257542F6&0&0000
+libwdi:debug [wdi_create_list] Device description: 'HD Pro Webcam C920 (Interface 0)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_8087&PID_0032&REV_0000
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_8087&Class_E0&SubClass_01&Prot_01
+libwdi:debug [wdi_create_list] Driver version: 23.90.0.8
+libwdi:debug [wdi_create_list] BTHUSB USB device (5): USB\VID_8087&PID_0032\7&1200076F&0&1
+libwdi:debug [wdi_create_list] Device description: 'Intel(R) Wireless Bluetooth(R)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_046D&PID_0AAF&REV_0;03&MI_00
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_046d&Class_01&SubClass_01&Prot_00
+libwdi:debug [wdi_create_list] Upper filter: logi_audio_surround
+libwdi:debug [wdi_create_list] Driver version: 2024.7.60.8851
+libwdi:debug [wdi_create_list] usbaudio USB device (6): USB\VID_046D&PID_0AAF&MI_00\8&35D47F4D&0&0000
+libwdi:debug [wdi_create_list] Device description: 'Yeti X (Interface 0)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_1532&PID_0277&REV_0200&MI_02
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_1532&Class_03&SubClass_01&Prot_02
+libwdi:debug [wdi_create_list] Driver version: 6.2.9200.16547
+libwdi:debug [wdi_create_list] HidUsb USB device (7): USB\VID_1532&PID_0277&MI_02\7&CC3FB0B&0&0002
+libwdi:debug [wdi_create_list] Device description: 'Pro Type Ultra (Interface 2)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_1532&PID_054E&REV_0200&MI_01
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_1532&Class_01&SubClass_01&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] usbaudio USB device (8): USB\VID_1532&PID_054E&MI_01\7&B78B486&0&0001
+libwdi:debug [wdi_create_list] Device description: 'Razer Barracuda X (Interface 1)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_1532&PID_0277&REV_0200&MI_01
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_1532&Class_03&SubClass_00&Prot_01
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (9): USB\VID_1532&PID_0277&MI_01\7&CC3FB0B&0&0001
+libwdi:debug [wdi_create_list] Device description: 'Pro Type Ultra (Interface 1)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_1532&PID_054E&REV_0200&MI_00
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_1532&Class_03&SubClass_00&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (10): USB\VID_1532&PID_054E&MI_00\7&B78B486&0&0000
+libwdi:debug [wdi_create_list] Device description: 'Razer Barracuda X (Interface 0)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_1532&PID_0277&REV_0200&MI_00
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_1532&Class_03&SubClass_01&Prot_01
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (11): USB\VID_1532&PID_0277&MI_00\7&CC3FB0B&0&0000
+libwdi:debug [wdi_create_list] Device description: 'Pro Type Ultra (Interface 0)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_0FD9&PID_0084&REV_0110
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_0FD9&Class_03&SubClass_00&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (12): USB\VID_0FD9&PID_0084\EL27L1A09888
+libwdi:debug [wdi_create_list] Device description: 'Stream Deck Plus'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_046D&PID_08E5&REV_0021&MI_02
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_046d&Class_01&SubClass_02&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] usbaudio USB device (16): USB\VID_046D&PID_08E5&MI_02\7&257542F6&0&0002
+libwdi:debug [wdi_create_list] Device description: 'HD Pro Webcam C920 (Interface 2)'
+libwdi:debug [wdi_create_list] Hardware ID: 
+libwdi:debug [wdi_create_list] Compatible ID: 
+libwdi:debug [wdi_create_list] Driverless USB device (22): USB\VID_046D&PID_C53A&LAMPARRAY\7&12160F0C&0&3_SLOT00
+libwdi:debug [wdi_create_list] Device description: 'POWERPLAY'
+libwdi:debug [wdi_create_list] Hardware ID: 
+libwdi:debug [wdi_create_list] Compatible ID: 
+libwdi:debug [wdi_create_list] Driverless USB device (23): USB\VID_046D&PID_C53A&LAMPARRAY\7&12160F0C&0&3_SLOT01
+libwdi:debug [wdi_create_list] Device description: 'POWERPLAY'
+libwdi:debug [wdi_create_list] Hardware ID: 
+libwdi:debug [wdi_create_list] Compatible ID: 
+libwdi:debug [wdi_create_list] Driverless USB device (24): USB\VID_046D&PID_C53A&LAMPARRAY\7&12160F0C&0&3_SLOT02
+libwdi:debug [wdi_create_list] Device description: 'POWERPLAY'
+libwdi:debug [wdi_create_list] Hardware ID: 
+libwdi:debug [wdi_create_list] Compatible ID: 
+libwdi:debug [wdi_create_list] Driverless USB device (25): USB\VID_046D&PID_C53A&LAMPARRAY\7&12160F0C&0&3_SLOT03
+libwdi:debug [wdi_create_list] Device description: 'POWERPLAY'
+libwdi:debug [wdi_create_list] Hardware ID: 
+libwdi:debug [wdi_create_list] Compatible ID: 
+libwdi:debug [wdi_create_list] Driverless USB device (26): USB\VID_046D&PID_C53A&LAMPARRAY\7&12160F0C&0&3_SLOT04
+libwdi:debug [wdi_create_list] Device description: 'POWERPLAY'
+libwdi:debug [wdi_create_list] Hardware ID: 
+libwdi:debug [wdi_create_list] Compatible ID: 
+libwdi:debug [wdi_create_list] Driverless USB device (27): USB\VID_046D&PID_C53A&LAMPARRAY\7&12160F0C&0&3_SLOT05
+libwdi:debug [wdi_create_list] Device description: 'POWERPLAY'
+libwdi:debug [wdi_create_list] Hardware ID: 
+libwdi:debug [wdi_create_list] Compatible ID: 
+libwdi:debug [wdi_create_list] Driverless USB device (28): USB\VID_046D&PID_C53A&LAMPARRAY\7&12160F0C&0&3_SLOT06
+libwdi:debug [wdi_create_list] Device description: 'POWERPLAY'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_046D&PID_C53A&REV_4003&MI_00
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_046d&Class_03&SubClass_01&Prot_01
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (29): USB\VID_046D&PID_C53A&MI_00\7&12160F0C&0&0000
+libwdi:debug [wdi_create_list] Device description: 'USB Receiver (Interface 0)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_046D&PID_0AAF&REV_0;03&MI_03
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_046d&Class_03&SubClass_00&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (32): USB\VID_046D&PID_0AAF&MI_03\8&35D47F4D&0&0003
+libwdi:debug [wdi_create_list] Device description: 'Yeti X (Interface 3)'
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_046D&PID_C53A&REV_4003&MI_01
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_046d&Class_03&SubClass_01&Prot_02
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (33): USB\VID_046D&PID_C53A&MI_01\7&12160F0C&0&0001
+libwdi:debug [wdi_create_list] Device description: 'USB Receiver (Interface 1)'
+23 devices found.
+libwdi:debug [wdi_create_list] Hardware ID: USB\VID_26CE&PID_01A2&REV_0000
+libwdi:debug [wdi_create_list] Compatible ID: USB\COMPAT_VID_26CE&Class_03&SubClass_00&Prot_00
+libwdi:debug [wdi_create_list] Driver version: 10.0.26100.5074
+libwdi:debug [wdi_create_list] HidUsb USB device (34): USB\VID_26CE&PID_01A2\A02019100900
+libwdi:debug [wdi_create_list] Device description: 'LED Controller'

@@ -3,9 +3,9 @@ import pyvjoy
 import time
 
 # -------------------------------
-VID = 0x44f   # replace with your wheel's vendor ID
-PID = 0xb604   # replace with your wheel's product ID
-VJOY_ID = 1
+VID = 0x44F  # replace with your wheel's vendor ID
+PID = 0xB604  # replace with your wheel's product ID
+VJOY_ID = 10
 
 # -------------------------------
 # Open HID device
@@ -20,13 +20,18 @@ print("Wheel detected! Reading HID reports...")
 j = pyvjoy.VJoyDevice(VJOY_ID)
 
 
-
 # Mapping from HID report values to vJoy button indices
 BUTTON_REPORTS = {
-    (1, 16, 0, 124, 4, 255, 255): 1,   # Button 1
-    (1, 64, 0, 124, 4, 255, 255): 2,   # Button 2
-    (1, 128, 0, 124, 4, 255, 255): 3,  # Button 3
-    (1, 0, 2, 124, 4, 255, 255): 4     # Button 4
+    (2, 0): 1,
+    (4, 0): 2,
+    (8, 0): 3,
+    (16, 0): 8,
+    (0, 2): 5,
+    (128, 0): 6,
+    (32, 0): 4,
+    (1, 0): 7,
+    (64, 0): 9,
+    (0, 1): 10,
 }
 
 # Store the last pressed button
@@ -34,35 +39,37 @@ last_button = None
 
 test = int(16383 / 127)
 
-def map_buttons(report):
+
+def map_buttons(byte_1, byte_2):
     """
     Takes a HID report list and returns the currently pressed button index (1-4)
     or None if no button is pressed.
     Keeps track of last pressed button to handle 'release' reports.
     """
     global last_button
-    
-    report_tuple = tuple(report)
-    
+
+    report_tuple = (byte_1, byte_2)
+
     if report_tuple in BUTTON_REPORTS:
         # A button is pressed
         last_button = BUTTON_REPORTS[report_tuple]
         return last_button
     else:
         # No recognized button in this report, return last pressed if it exists
-        return last_button
-    
+        return None
+
+
 def map_steering_byte(byte_val):
     """
     Map a single steering byte (0-255) to vJoy axis (0-32767)
-    
+
     Byte interpretation:
     - 0 -> full right
     - 127 -> full right
     - 128 -> full left
     - 255 -> near middle
     """
-    
+
     if byte_val >= 128 and byte_val <= 255:
         steering_vjoy = int(test * (byte_val - 128))
     else:
@@ -70,11 +77,12 @@ def map_steering_byte(byte_val):
 
     if steering_vjoy > 32767:
         steering_vjoy = 32767
-    
+
     # Send to vJoy
     print(steering_vjoy)
-    j.set_axis(pyvjoy.HID_USAGE_X, steering_vjoy)
+    j.set_axis(pyvjoy.HID_USAGE_X, 32767 - steering_vjoy)
     return steering_vjoy
+
 
 def map_accelerate(byte_val):
     """
@@ -87,6 +95,7 @@ def map_accelerate(byte_val):
     j.set_axis(pyvjoy.HID_USAGE_Y, vjoy_val)  # HID_USAGE_Y = Accelerator
     return vjoy_val
 
+
 def map_brake(byte_val):
     """
     Map brake byte (0-255) to vJoy axis (0-32767)
@@ -98,36 +107,27 @@ def map_brake(byte_val):
     j.set_axis(pyvjoy.HID_USAGE_RZ, vjoy_val)  # HID_USAGE_RZ = Brake
     return vjoy_val
 
+
 # -------------------------------
 # Main loop
 while True:
     data = dev.read(64)  # read one HID report
 
-    # -------------------------------
-    # TODO: Parse HID report to axes/buttons
-    steering_value = 16000
-    throttle_value = 32767
-    brake_value = 0
-    button1_pressed = False
-    button2_pressed = False
-
     if data:
-        # print(data)  # Observe which bytes change
-        
-        
-        # button_index  = map_buttons(data)
-        # print(f"Report: {data} -> Button: {button_index }")
+        print(data)  # Observe which bytes change
+
+        button_index = map_buttons(data[1], data[2])
 
         for i in range(1, 5):
             j.set_button(i, 0)
 
         # Press mapped button if exists
-        # if button_index is not None:
-        #     j.set_button(button_index, 1)
+        if button_index is not None:
+            print(f"Report: {data} -> Button: {button_index }")
+            j.set_button(button_index, 1)
 
         map_steering_byte(data[4])
         map_accelerate(data[5])
         map_brake(data[6])
-        
 
     time.sleep(0.005)

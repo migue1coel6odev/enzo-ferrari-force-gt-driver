@@ -1,4 +1,5 @@
-import hid
+import pyvjoy
 
-for d in hid.enumerate():
-    print(hex(d['vendor_id']), hex(d['product_id']), d['product_string'])
+j = pyvjoy.VJoyDevice(1)  # device ID 1
+status = j.get_vjd_status()
+print(status)
